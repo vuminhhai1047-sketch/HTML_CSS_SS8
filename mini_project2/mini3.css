@@ -1,0 +1,113 @@
+* {
+    padding: 0px;
+    margin: 0px;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #FFF7ED;
+}
+
+header {
+    background-color: #FDE68A;
+    padding: 50px;
+    text-align: center;
+    font-size: larger;
+}
+
+header h1  {
+    font-weight: bold;
+    color: #78350F;
+    font-size: 40px;
+}
+
+header p {
+    padding-top: 10px;
+    font-size:  25px;
+}
+
+.full .nav {
+    background-color: #FED7AA;
+    padding: 15px;
+    text-align: center;
+}
+
+.full .nav a {
+    margin-left: 20px;
+    text-decoration: none;
+    font-weight:bolder;
+    color:#78350F;
+    font-size: large;
+    transition: transform 0.3s linear, color 0.3s, background-color 0.3s, padding 0.3s;
+}
+
+.full .nav a:hover {
+    background-color:#78350F ;
+    padding: 7px;
+    border-radius: 10px;
+    color: white;
+}
+
+
+h2 {
+    text-align: center;
+    color:#78350F;
+    margin-top: 40px;
+    font-weight: bolder;
+    font-size: 30px;
+}
+
+.doctor img {
+    width: 120px;
+    height:120px;
+    border-radius: 50%;
+}
+
+.doctor div {
+    display: inline-block;
+    margin: 20px;
+    text-align: center;
+    background-color: white;
+    padding: 40px;
+    border-radius: 20px;
+}
+
+
+.doctor .doctor1 {
+    padding: 40px 75px;
+}
+
+
+.doctor {
+    margin-top: 20px;
+    margin-left: 340px;
+    transition:  transform 0.3s;
+}
+
+
+.doctor div:hover {
+    transform: translateY(-10px);
+    background-color: #FFFBEB;
+}
+
+
+
+
+
+
+footer {
+    background-color: #78350F;
+    text-align: center;
+    color: white;
+    padding: 20px;
+    margin-top: 80px;
+}
+
+
+
+
+
+
+
+
+
